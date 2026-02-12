@@ -44,6 +44,7 @@ document.getElementById('botao5').onclick = function () {
  pagina5.style.display = 'none';
   
 };
+/*
 document.getElementById('botao6').onclick = function () {
   pagina.style.display = 'none';
  pagina2.style.display = 'none';
@@ -51,7 +52,5 @@ document.getElementById('botao6').onclick = function () {
  pagina4.style.display = 'none';
  pagina5.style.display = 'none';
 
-};
-
-
+};*/
 
